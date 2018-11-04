@@ -13,4 +13,4 @@
 * Then we tried to combine these three values, looking for some other information. For example, we have combined azimuth information and roll, and this is the result (clustering already done with k=8):
 ![theory2 - plot azimuth and roll](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/azimuth_roll_k8.png?raw=true)
 
-All these theoreis where discarded after a meeting with Francisco, where we realised this were not the task asked.
+All these theoreis where discarded after a meeting with Francisco, where we realised this were not the task asked and we started a new way of interpreting the results. All details about this new way of interpret in [Session 9 page](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Session-9).
