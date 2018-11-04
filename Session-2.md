@@ -1,4 +1,3 @@
-# Session 2
 ## Date: 18-10-2018
 ## Topic: Starting our project, making some decisions
 ## Description:
