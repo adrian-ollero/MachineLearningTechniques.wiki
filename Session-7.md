@@ -1,4 +1,3 @@
-# Session 7
 ## Date: 30-10-2018
 ## Topic: Fix all problems Francisco told us
 ## Description:
