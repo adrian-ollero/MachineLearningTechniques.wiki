@@ -1,5 +1,3 @@
-# Session 1
-
 ## Date: 17-10-2018
 ## Topic: Meeting to study the problem
 ## Description:
