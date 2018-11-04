@@ -1,4 +1,3 @@
-# Session 6
 ## Date: 28-10-2018
 ## Topic: Do all the tasks now using the Gyroscope
 ## Description:
