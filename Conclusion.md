@@ -14,3 +14,13 @@ This is the correlation plot of the three features selected:
 ![Correlation of features selected](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/correlation/orientation_correlation_filtered.png)
 Heatmap:
 ![Heatmap](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/correlation/orientation_correlation_filtered_heatmap.png)
+
+## 3. Hierarchical Clustering Analysis of Features
+We build the hierarchical clustering for the 3 features left for the Orientation, to do it we normalize the data because the 3 features were in a different range. But we really can’t extract any useful information about it, as there are only a few of them and the plot isn’t significative.
+![HCA diagram](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/orientation_hcaf_dendogram.png)
+
+## 4. Principal Component Analysis
+
+Principal component analysis (PCA) is a popular technique for dimensionality reduction. PCA is an orthogonal linear transformation that turns a set of possibly correlated variables into a new set of variables that are as uncorrelated as possible.
+
+
