@@ -6,7 +6,7 @@
 4. [Principal Component Analysis](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion#4-principal-component-analysis)
 5. [Normalized Data](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion#5-normalized-data)
 6. [Interpretation](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion#6-interpretation)
-   6.1. [Our real life conclusions](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion#our-real-life-conclusions)
+6.1. [Our real life conclusions](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion#our-real-life-conclusions)
 
 ## 1. Load data
 After observing the dataset, we have decided to obtain only the necessary features. In this case we filter by the Gyroscope and Orientation. Also, to reduce the number of elements, we filtered by two days (the 3rd and 4th), and in addition we reduce the elements merging every 3 of them into one calculating its mean.
