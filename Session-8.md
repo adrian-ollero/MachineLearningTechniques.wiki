@@ -4,7 +4,7 @@
 * First of all we store each cluster in a csv file and the outliers to another one.
 * Then we search information about what is the Azimuth, Pitch and Roll orientation values:
 
-////////////////// IMAGEN /////////////
+![oreintation-parameter-description](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/doc_img/azimuth_pitch_roll_description.PNG?raw=true)
 * So we find that Azimuth values goes from -180 to 180, Pitch from -180 to 180 and Roll from -90 to 90. We also download an application in order to reproduce the values in our mobile phones.
 
 ## Some theories
