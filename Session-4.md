@@ -1,4 +1,3 @@
-# Session 4
 ## Date: 24-10-2018
 ## Topic: Meeting with Francisco and try to fix problems asked
 ## Description:
