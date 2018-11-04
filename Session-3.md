@@ -1,4 +1,3 @@
-# Session 3
 ## Date: 19-10-2018
 ## Topic: Fix the code with Francisco’s advises and continue with the problem
 ## Description:
