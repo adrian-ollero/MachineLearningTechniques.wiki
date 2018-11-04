@@ -9,3 +9,5 @@ This is the Machine Learning Techniques LabBook where we will place the meetings
 * [Session 7](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Session-7)
 * [Session 8](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Session-8)
 * [Session 9](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Session-9)
+
+The [Conclusions](https://github.com/adrian-ollero/MachineLearningTechniques/wiki/Conclusion) of all the tasks can be found in this wiki.
