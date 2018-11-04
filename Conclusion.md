@@ -23,4 +23,23 @@ We build the hierarchical clustering for the 3 features left for the Orientation
 
 Principal component analysis (PCA) is a popular technique for dimensionality reduction. PCA is an orthogonal linear transformation that turns a set of possibly correlated variables into a new set of variables that are as uncorrelated as possible.
 
+![PCA](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/pca_clustering_plots/orientation_nd_pca_3d.png)
+
+We can’t conclude anything from this plot, so we calculate the k-means trying to extract more information of it. 
+
+![PCA K-Means](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/pca_clustering_plots/orientation_kmeans_pca_k8_clustered.png)
+
+To see it in a better way we calculate the Local Outlier Factor and also plot it, we can see a bunch of outliers, that may be cause because of noise in the data, or maybe its because the k-means doesn’t give us good clusters at the end, we decided to stay with this last interpretation because k-means doesn’t use to give really good interpretable results.
+
+![K-Means LOF](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/pca_clustering_plots/orientation_pca_outliers_LOF.png)
+
+## 5. Normalized Data
+As the dataframe in the end is composed only for three features and the PCA results are not significant so we decided to used the original data. However, even the three features represents angles, the ranges of the angles are different for each one (Azimuth: [0, 360], Pitch: [-180, 180], Roll: [-180, 180]). Then, we decided to normalize the data. 
+
+![Normalized data](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/raw_data/orientation_normalized_data_filtered_3d.png)
+
+Once the data is normalized we try to abstract some more information calculating k-means clustering.
+In order to calculate the clusters, first we need to know which is the best value for k (number of clusters):
+
+
 
