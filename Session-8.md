@@ -12,3 +12,5 @@
 ![theory1 - plot pitch and roll](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/pitch_roll_2d_clustering_k5.png?raw=true)
 * Then we tried to combine these three values, looking for some other information. For example, we have combined azimuth information and roll, and this is the result (clustering already done with k=8):
 ![theory2 - plot azimuth and roll](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/azimuth_roll_k8.png?raw=true)
+
+All these theoreis where discarded after a meeting with Francisco, where we realised this were not the task asked.
