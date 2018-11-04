@@ -41,5 +41,32 @@ As the dataframe in the end is composed only for three features and the PCA resu
 Once the data is normalized we try to abstract some more information calculating k-means clustering.
 In order to calculate the clusters, first we need to know which is the best value for k (number of clusters):
 
+![Distortion and Silhouette](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/orientation_nd_distortion_and_silhouette.png)
+
+Taking a look at the plots above we can see that best value (low distortion and high silhouette) is k=8. Now, the clustering can be performed:
+
+![Clustering](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/orientation_kmeans_nd_k8_clustered.png)
+
+Using LOF we can identify whether there are outliers and which are those ouliers.
+
+![LOF](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/orientation_nd_outliers_LOF.png)
+
+This outliers can be deleted and stored in case we need to work with them later. Now clustering must be performed again as, once outliers have been removed, the data is more accurate. Value of k is now 8 again, as we can see in the plots balow:
+
+![Distorsion and silhouette deleted](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/orientation_nd_outliers_deleted_distortion_and_silhouette.png)
+
+Results of clustering:
+
+![New clustering](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable1/img/n_data_clustering_plots/orientation_kmeans_nd_outliers_deleted_k8_clustered.png)
+
+Then the centers are stored and can be interpreted.
+
+## 6. Interpretation
+
+
+
+
+
+
 
 
