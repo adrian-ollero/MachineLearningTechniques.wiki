@@ -1,4 +1,3 @@
-# Session 5
 ## Date: 27-10-2018
 ## Topic: All tasks completed for Orientation + Git Structured
 ## Description: 
