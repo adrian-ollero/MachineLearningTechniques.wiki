@@ -8,8 +8,11 @@ Then, the dataframe is merged with Moriarty dataframe and for each record, a 0 i
 # MODELING
 ## First Approach
 Firstly we used Gaussian Naive-Bayes model and it is applied to the whole dataframe:
+
 ![Gaussian FA](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Wiki/NB_G_1.png)
+
 The result is bad, as there is no attacks predicted. Then, we decided to try with Complement Naive-Bayes which result is quite better:
+
 ![Complement FA](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Wiki/NB_C_1.png)
 
 ## Second Approach
