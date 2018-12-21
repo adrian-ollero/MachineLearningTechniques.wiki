@@ -16,6 +16,24 @@ The result is bad, as there is no attacks predicted. Then, we decided to try wit
 ![Complement FA](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Wiki/NB_C_1.png)
 
 ## Second Approach
+For this second approach we first balance the data using K-means clustering with k=6, which result is shown in the plot below, but only for the last 20000 records, where the most 1 can be found, and also we discarded the Azimuth feature as is not relevant for the results.
+
+![Kmeans clusteirng](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Clustering.png)
+
+Then we tried Complement Naive-Bayes, which results are the best:
+
+![Complement SA](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Wiki/NB_C_2_a.png)
+
+![Complement SA b](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/Wiki/NB_C_2_b.png)
+
+Finally we applied KNN, but did not work for our data.
+
+![parametrization ](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/KNN_Parametrization.png)
+
+![KNN ](https://github.com/adrian-ollero/MachineLearningTechniques/blob/Entregable2/img/KNN_ConfussionMatrix.png)
 
 # Improvement Proposal
+In order to improve the quality of the results we should apply the following:
+* Repeat this second approach but, intead of using just the last 20000 records, use the whole dataframe. We would need more computational resources.
+* Chooose other features for the analisys and repeat all the process.
 
